@@ -1,0 +1,25 @@
+{
+  "source": "implementation/platform/cell-hosting-embedded.md",
+  "source_hash": "a1dcc6c707d1faf8",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "0578814dc85c0e07",
+      "outputs": [
+        {
+          "path": "crates/x0k-cell-hosting/src/embedded.rs",
+          "hash": "6d27df83c4060fcb"
+        },
+        {
+          "path": "crates/x0k-cell-hosting/tests/embedded/embedded_host.rs",
+          "hash": "c68b4e880402b069"
+        },
+        {
+          "path": "crates/x0k-cell-hosting/tests/embedded/main.rs",
+          "hash": "04d163d9d78a378f"
+        }
+      ]
+    }
+  ]
+}

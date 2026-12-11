@@ -1,0 +1,25 @@
+{
+  "source": "implementation/platform/runtime-catalog.md",
+  "source_hash": "56fbd92e6d0b4743",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "37ce780d819cd0e6",
+      "outputs": [
+        {
+          "path": "crates/x0k-runtime-native/shipped-modules.txt",
+          "hash": "9e16f8aba11ddf44"
+        },
+        {
+          "path": "crates/x0k-runtime-native/src/catalog.rs",
+          "hash": "f21ba5f572e13736"
+        },
+        {
+          "path": "crates/x0k-runtime-native/tests/catalog.rs",
+          "hash": "b12f9b0a5a4ac47e"
+        }
+      ]
+    }
+  ]
+}

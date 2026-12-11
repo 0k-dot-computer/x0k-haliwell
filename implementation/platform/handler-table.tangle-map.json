@@ -1,0 +1,17 @@
+{
+  "source": "implementation/platform/handler-table.md",
+  "source_hash": "4621c1656e79fb9c",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "409c89914f2550da",
+      "outputs": [
+        {
+          "path": "crates/x0k-cell-hosting/src/handler_table.rs",
+          "hash": "3b5ca8dd8ade5277"
+        }
+      ]
+    }
+  ]
+}

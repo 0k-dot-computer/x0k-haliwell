@@ -1,0 +1,25 @@
+[workspace]
+resolver = "2"
+members = ["crates/x0k-budgeted-dir", "crates/x0k-cell-cog", "crates/x0k-cell-hosting", "crates/x0k-cell-manifest", "crates/x0k-datum", "crates/x0k-datum-derive", "crates/x0k-edge-abi", "crates/x0k-haliwell-host", "crates/x0k-journal", "crates/x0k-operation-session", "crates/x0k-operation-wire", "crates/x0k-runtime", "crates/x0k-runtime-contract", "crates/x0k-runtime-native", "crates/x0k-runtime-wasm", "crates/x0k-wasm-guest",
+]
+
+[workspace.package]
+edition = "2021"
+
+[workspace.dependencies]
+anyhow = "1.0"
+chrono = { version = "0.4", features = ["serde"] }
+futures = "0.3"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "1.0"
+tokio = { version = "1", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+ts-rs = "12"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3

@@ -1,0 +1,17 @@
+{
+  "source": "implementation/platform/runtime-first-of.md",
+  "source_hash": "82070d0812b17a8e",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "af751ed0778f55e9",
+      "outputs": [
+        {
+          "path": "crates/x0k-runtime/src/first_of.rs",
+          "hash": "08bb6f065124951a"
+        }
+      ]
+    }
+  ]
+}

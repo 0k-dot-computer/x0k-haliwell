@@ -1,0 +1,17 @@
+{
+  "source": "implementation/platform/session-records.md",
+  "source_hash": "cb838722b8916a1a",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "9c9cd2932e690132",
+      "outputs": [
+        {
+          "path": "crates/x0k-runtime-contract/src/session_records.rs",
+          "hash": "a7f9f84db376c89a"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "source": "implementation/platform/datum-cbor.md",
+  "source_hash": "88071ec33335e5e5",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "bd4ae1764940c950",
+      "outputs": [
+        {
+          "path": "crates/x0k-datum/src/cbor.rs",
+          "hash": "832c0a24a263ae39"
+        }
+      ]
+    }
+  ]
+}

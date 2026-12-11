@@ -1,0 +1,17 @@
+name: macos-ci
+on:
+  push:
+  pull_request:
+jobs:
+  macos:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install wasm32-unknown-unknown target
+        run: rustup target add wasm32-unknown-unknown
+      - name: Build wasm32 guest examples
+        run: cargo build --locked -p x0k-wasm-guest --examples --target wasm32-unknown-unknown --release
+      - name: Build workspace and x0k-haliwell-host binary
+        run: cargo build --locked --workspace
+      - name: Run full test suite (sandbox, metering, and sidecar subprocess proofs)
+        run: cargo test --locked --workspace

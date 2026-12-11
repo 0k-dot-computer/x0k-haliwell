@@ -1,0 +1,17 @@
+{
+  "source": "implementation/platform/runtime-tape.md",
+  "source_hash": "73493dcce6b9a865",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "987ac26f9f5d6c2b",
+      "outputs": [
+        {
+          "path": "crates/x0k-runtime/src/tape.rs",
+          "hash": "cab5e109f3f29f70"
+        }
+      ]
+    }
+  ]
+}

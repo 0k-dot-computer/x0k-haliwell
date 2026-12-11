@@ -1,0 +1,53 @@
+{
+  "source": "implementation/platform/cell-hosting.md",
+  "source_hash": "fde4d5bb49e1fda7",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "7e1d9a6cd8bd9544",
+      "outputs": [
+        {
+          "path": "crates/x0k-cell-hosting/Cargo.toml",
+          "hash": "1125d26f338e71f2"
+        },
+        {
+          "path": "crates/x0k-cell-hosting/src/lib.rs",
+          "hash": "42ca00de63683e27"
+        },
+        {
+          "path": "crates/x0k-cell-hosting/src/edges.rs",
+          "hash": "e6ff1df2b523d9d5"
+        },
+        {
+          "path": "crates/x0k-cell-hosting/src/edges/facts.rs",
+          "hash": "31c0ed5b77339e96"
+        },
+        {
+          "path": "crates/x0k-cell-hosting/src/edges/owner.rs",
+          "hash": "8cfdc82737943fe2"
+        },
+        {
+          "path": "crates/x0k-cell-hosting/src/edges/views.rs",
+          "hash": "1d6318df3503b409"
+        },
+        {
+          "path": "crates/x0k-cell-hosting/src/carried.rs",
+          "hash": "3119a7dadce2c8a7"
+        },
+        {
+          "path": "crates/x0k-cell-hosting/src/carried/facts.rs",
+          "hash": "ede1bff96e1523cb"
+        },
+        {
+          "path": "crates/x0k-cell-hosting/src/carried/views.rs",
+          "hash": "f129ad207634f241"
+        },
+        {
+          "path": "crates/x0k-cell-hosting/tests/embedded/carried.rs",
+          "hash": "5bfaa368c66ac560"
+        }
+      ]
+    }
+  ]
+}

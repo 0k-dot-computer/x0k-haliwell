@@ -1,0 +1,21 @@
+{
+  "source": "implementation/platform/runtime-rows.md",
+  "source_hash": "14b05d93d27960ca",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "75e6e3e1f3fb0460",
+      "outputs": [
+        {
+          "path": "crates/x0k-runtime/src/row.rs",
+          "hash": "7b87261237f6a784"
+        },
+        {
+          "path": "crates/x0k-runtime/src/row_datum.rs",
+          "hash": "ad6d282732617a87"
+        }
+      ]
+    }
+  ]
+}

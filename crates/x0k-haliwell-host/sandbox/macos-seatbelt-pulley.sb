@@ -1,0 +1,26 @@
+(version 1)
+(deny default)
+(import "system.sb")
+
+;; Allow executing only the pinned x0k-haliwell-host binary (zero child process exec).
+(if (param "HOST_BIN")
+    (begin
+        (allow process-exec (literal (param "HOST_BIN")))
+        (allow file-read* file-map-executable (literal (param "HOST_BIN")))))
+
+;; Optional durable data directory (omit in `--ephemeral` mode for zero disk writes).
+(if (param "DATA_DIR")
+    (allow file-read* file-write* (subpath (param "DATA_DIR"))))
+
+;; Optional Unix domain socket path (omit when using inherited `--fd` socketpair or `--stdio`).
+(if (param "SOCKET_PATH")
+    (begin
+        (allow file-read* file-write* (literal (param "SOCKET_PATH")))
+        (allow network-bind network-inbound (local unix-socket (literal (param "SOCKET_PATH"))))))
+
+;; Defense-in-depth explicit denials: zero IP networking, zero JIT pages.
+;; Paired with macOS Hardened Runtime (zero entitlements), the kernel also kills
+;; any attempt to map unsigned executable memory with CS_KILL.
+(deny network-outbound)
+(deny network-inbound (remote ip))
+(deny dynamic-code-generation)

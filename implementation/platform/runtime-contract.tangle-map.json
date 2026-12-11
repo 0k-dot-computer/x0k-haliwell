@@ -1,0 +1,21 @@
+{
+  "source": "implementation/platform/runtime-contract.md",
+  "source_hash": "5134bfaf5a4c3942",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "c99f3fe351d34bbf",
+      "outputs": [
+        {
+          "path": "crates/x0k-runtime-contract/Cargo.toml",
+          "hash": "dd47c4a0e3844934"
+        },
+        {
+          "path": "crates/x0k-runtime-contract/src/lib.rs",
+          "hash": "e70e95156b09ab01"
+        }
+      ]
+    }
+  ]
+}

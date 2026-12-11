@@ -1,0 +1,25 @@
+{
+  "source": "implementation/platform/cell-cog-host.md",
+  "source_hash": "f3add2722878ae82",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "946e532002b13db8",
+      "outputs": [
+        {
+          "path": "crates/x0k-cell-cog/src/host.rs",
+          "hash": "76c1bad39affb725"
+        },
+        {
+          "path": "crates/x0k-cell-cog/src/journal_name.rs",
+          "hash": "8e7a5b7984e7848a"
+        },
+        {
+          "path": "crates/x0k-cell-cog/tests/host.rs",
+          "hash": "874aae77e8030f5b"
+        }
+      ]
+    }
+  ]
+}

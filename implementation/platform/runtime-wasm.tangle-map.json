@@ -1,0 +1,25 @@
+{
+  "source": "implementation/platform/runtime-wasm.md",
+  "source_hash": "fee5b2a3e46a401d",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "1d1d6e20e98305c4",
+      "outputs": [
+        {
+          "path": "crates/x0k-runtime-wasm/Cargo.toml",
+          "hash": "f7befbbde38041b7"
+        },
+        {
+          "path": "crates/x0k-runtime-wasm/src/lib.rs",
+          "hash": "43024dd5c332483e"
+        },
+        {
+          "path": "crates/x0k-runtime-wasm/src/tests.rs",
+          "hash": "6bec06c127095973"
+        }
+      ]
+    }
+  ]
+}

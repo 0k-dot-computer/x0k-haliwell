@@ -1,0 +1,17 @@
+{
+  "source": "implementation/platform/runtime-sealed-calls.md",
+  "source_hash": "2fc2b7990bc32c38",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "aa52ca6bf49b59bf",
+      "outputs": [
+        {
+          "path": "crates/x0k-runtime/src/sealed.rs",
+          "hash": "8902711bf2568c9f"
+        }
+      ]
+    }
+  ]
+}

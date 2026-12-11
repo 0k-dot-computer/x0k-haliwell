@@ -1,0 +1,25 @@
+{
+  "source": "implementation/platform/runtime-adapters.md",
+  "source_hash": "9e173a38751ad73e",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "48c0526f20b4e3ac",
+      "outputs": [
+        {
+          "path": "crates/x0k-runtime/src/adapter.rs",
+          "hash": "681e8f13954916f9"
+        },
+        {
+          "path": "crates/x0k-runtime/src/install.rs",
+          "hash": "22e5388dda58ca33"
+        },
+        {
+          "path": "crates/x0k-runtime/src/budget.rs",
+          "hash": "81b59d6a2a79e5c6"
+        }
+      ]
+    }
+  ]
+}

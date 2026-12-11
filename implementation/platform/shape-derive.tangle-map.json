@@ -1,0 +1,21 @@
+{
+  "source": "implementation/platform/shape-derive.md",
+  "source_hash": "a9f052918cc9e691",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "abf6045d83c8cb64",
+      "outputs": [
+        {
+          "path": "crates/x0k-datum-derive/src/lib.rs",
+          "hash": "e9e510116ef205ed"
+        },
+        {
+          "path": "crates/x0k-datum-derive/Cargo.toml",
+          "hash": "3c122538ef04ae2b"
+        }
+      ]
+    }
+  ]
+}

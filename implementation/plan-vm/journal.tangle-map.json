@@ -1,0 +1,49 @@
+{
+  "source": "implementation/plan-vm/journal.md",
+  "source_hash": "a8037970f78c2832",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "18115da2be130b8c",
+      "outputs": [
+        {
+          "path": "crates/x0k-journal/Cargo.toml",
+          "hash": "b8c4b7253a04b327"
+        },
+        {
+          "path": "crates/x0k-journal/src/lib.rs",
+          "hash": "4f32dda679ded496"
+        },
+        {
+          "path": "crates/x0k-journal/src/canonical_json.rs",
+          "hash": "2baf35c5fb14a055"
+        },
+        {
+          "path": "crates/x0k-journal/src/admit.rs",
+          "hash": "8fbc767a21fc39f5"
+        },
+        {
+          "path": "crates/x0k-journal/src/file.rs",
+          "hash": "60c4b1c2d2af8bb6"
+        },
+        {
+          "path": "crates/x0k-journal/src/sha256.rs",
+          "hash": "1dad64ab25324ed5"
+        },
+        {
+          "path": "crates/x0k-journal/src/memory.rs",
+          "hash": "d812bde8a232ab06"
+        },
+        {
+          "path": "crates/x0k-journal/tests/file_journal.rs",
+          "hash": "ef1507164cc3f653"
+        },
+        {
+          "path": "crates/x0k-journal/tests/resident_rows.rs",
+          "hash": "df974a6e7ad85c09"
+        }
+      ]
+    }
+  ]
+}

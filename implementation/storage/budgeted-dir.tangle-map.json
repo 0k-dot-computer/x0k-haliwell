@@ -1,0 +1,21 @@
+{
+  "source": "implementation/storage/budgeted-dir.md",
+  "source_hash": "0e48518e716218a2",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "52655146a081a889",
+      "outputs": [
+        {
+          "path": "crates/x0k-budgeted-dir/Cargo.toml",
+          "hash": "76e482f2bab6970c"
+        },
+        {
+          "path": "crates/x0k-budgeted-dir/src/lib.rs",
+          "hash": "340effe1ca470d9f"
+        }
+      ]
+    }
+  ]
+}

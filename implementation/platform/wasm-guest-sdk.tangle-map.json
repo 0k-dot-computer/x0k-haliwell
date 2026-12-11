@@ -1,0 +1,29 @@
+{
+  "source": "implementation/platform/wasm-guest-sdk.md",
+  "source_hash": "cbe35a5cce0b740c",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "1c85f48b82e18713",
+      "outputs": [
+        {
+          "path": "crates/x0k-wasm-guest/Cargo.toml",
+          "hash": "9650092f232881f9"
+        },
+        {
+          "path": "crates/x0k-wasm-guest/src/lib.rs",
+          "hash": "9e1265ad608559c5"
+        },
+        {
+          "path": "crates/x0k-wasm-guest/examples/echo_extension.rs",
+          "hash": "30ea2fa0461623ad"
+        },
+        {
+          "path": "crates/x0k-wasm-guest/examples/v2_extension.rs",
+          "hash": "6586d3c51dc3baf1"
+        }
+      ]
+    }
+  ]
+}

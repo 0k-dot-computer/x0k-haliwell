@@ -1,0 +1,41 @@
+{
+  "source": "implementation/plan-vm/edge-abi.md",
+  "source_hash": "88e723bcd68fdec8",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "cff0abbc82fecd61",
+      "outputs": [
+        {
+          "path": "crates/x0k-edge-abi/Cargo.toml",
+          "hash": "86ef4e93119394f6"
+        },
+        {
+          "path": "crates/x0k-edge-abi/src/lib.rs",
+          "hash": "a8aa760a739fe159"
+        },
+        {
+          "path": "quarantine/x0k-vm-host/src/bin/edge_conformance.rs",
+          "hash": "1cd3ee313d9e1f00"
+        },
+        {
+          "path": "quarantine/x0k-vm-host/tests/fixtures/edge-conforming.c",
+          "hash": "ede94399dad1f13a"
+        },
+        {
+          "path": "quarantine/x0k-vm-host/tests/fixtures/edge-violating.c",
+          "hash": "b6f331e677a23fd9"
+        },
+        {
+          "path": "quarantine/x0k-vm-host/tests/fixtures/edge-optional.c",
+          "hash": "a88c05044e31be46"
+        },
+        {
+          "path": "quarantine/x0k-vm-host/tests/edge_conformance.rs",
+          "hash": "184b16f9dd7cb860"
+        }
+      ]
+    }
+  ]
+}

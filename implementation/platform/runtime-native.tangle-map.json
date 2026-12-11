@@ -1,0 +1,69 @@
+{
+  "source": "implementation/platform/runtime-native.md",
+  "source_hash": "e8864294fdf74275",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "9cc52d494b3e9682",
+      "outputs": [
+        {
+          "path": "crates/x0k-runtime-native/Cargo.toml",
+          "hash": "9c097d527aa2a8cd"
+        },
+        {
+          "path": "crates/x0k-runtime-native/src/store.rs",
+          "hash": "e3f22d527eb92e62"
+        },
+        {
+          "path": "crates/x0k-runtime-native/src/edges.rs",
+          "hash": "9fc9f148f7cb9b30"
+        },
+        {
+          "path": "crates/x0k-runtime-native/src/keys.rs",
+          "hash": "51d6924d7722cae9"
+        },
+        {
+          "path": "crates/x0k-runtime-native/src/views.rs",
+          "hash": "8bf67be1185ffdec"
+        },
+        {
+          "path": "crates/x0k-runtime-native/src/seeds.rs",
+          "hash": "f19a71809bc15c89"
+        },
+        {
+          "path": "crates/x0k-runtime-native/src/turn_clock.rs",
+          "hash": "f4f864451d4cbd9a"
+        },
+        {
+          "path": "crates/x0k-runtime-native/src/lib.rs",
+          "hash": "83513dc9de8a1bb0"
+        },
+        {
+          "path": "crates/x0k-runtime-native/tests/workers.rs",
+          "hash": "4f0a0da0e08a149b"
+        },
+        {
+          "path": "crates/x0k-runtime-native/tests/shared_rows.rs",
+          "hash": "c79d87a733f18233"
+        },
+        {
+          "path": "crates/x0k-runtime-native/tests/restart.rs",
+          "hash": "40b5f35575605fbf"
+        },
+        {
+          "path": "crates/x0k-runtime-native/tests/edge_forms.rs",
+          "hash": "fada20ed4c44efa6"
+        },
+        {
+          "path": "crates/x0k-runtime-native/tests/scoped_arguments.rs",
+          "hash": "3d459c4c6f794de3"
+        },
+        {
+          "path": "crates/x0k-runtime-native/tests/shell.rs",
+          "hash": "e74d727a4cd0365d"
+        }
+      ]
+    }
+  ]
+}

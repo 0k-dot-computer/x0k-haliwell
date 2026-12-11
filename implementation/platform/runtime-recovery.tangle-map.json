@@ -1,0 +1,25 @@
+{
+  "source": "implementation/platform/runtime-recovery.md",
+  "source_hash": "2ac9d2691519d92e",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "e5c562efb288853a",
+      "outputs": [
+        {
+          "path": "crates/x0k-runtime/src/recovery.rs",
+          "hash": "a0b3149b2964f7c7"
+        },
+        {
+          "path": "crates/x0k-runtime/src/open.rs",
+          "hash": "65c90beceb57e247"
+        },
+        {
+          "path": "crates/x0k-runtime/src/checkpoint.rs",
+          "hash": "dd0b43f22bcaf9f1"
+        }
+      ]
+    }
+  ]
+}

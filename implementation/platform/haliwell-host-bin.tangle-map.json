@@ -1,0 +1,37 @@
+{
+  "source": "implementation/platform/haliwell-host-bin.md",
+  "source_hash": "1109dd7366894275",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "3af5504299423be5",
+      "outputs": [
+        {
+          "path": "crates/x0k-haliwell-host/Cargo.toml",
+          "hash": "080f8af225d03ede"
+        },
+        {
+          "path": "crates/x0k-haliwell-host/src/protocol.rs",
+          "hash": "48d007f971320eee"
+        },
+        {
+          "path": "crates/x0k-haliwell-host/src/transport.rs",
+          "hash": "50e4a42be8edebe2"
+        },
+        {
+          "path": "crates/x0k-haliwell-host/src/lib.rs",
+          "hash": "7f452f345cff6583"
+        },
+        {
+          "path": "crates/x0k-haliwell-host/src/main.rs",
+          "hash": "245d12b5ee44d71e"
+        },
+        {
+          "path": "crates/x0k-haliwell-host/tests/host_process.rs",
+          "hash": "0529132c56dd2a7d"
+        }
+      ]
+    }
+  ]
+}

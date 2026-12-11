@@ -1,0 +1,45 @@
+{
+  "source": "implementation/platform/runtime-conformance.md",
+  "source_hash": "46d9930f3245280e",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "251b797e41a57386",
+      "outputs": [
+        {
+          "path": "crates/x0k-runtime/src/sim.rs",
+          "hash": "868c67fd27b63892"
+        },
+        {
+          "path": "crates/x0k-runtime/src/conformance/parks.rs",
+          "hash": "17f91035c3cb4af5"
+        },
+        {
+          "path": "crates/x0k-runtime/src/conformance/call_turns.rs",
+          "hash": "7018b1f17ad92974"
+        },
+        {
+          "path": "crates/x0k-runtime/src/conformance/restore.rs",
+          "hash": "138bb71f98e85eb7"
+        },
+        {
+          "path": "crates/x0k-runtime/src/conformance/by_reference.rs",
+          "hash": "d8ebfd64f63f52fd"
+        },
+        {
+          "path": "crates/x0k-runtime/src/conformance/heard.rs",
+          "hash": "17328d15a4ce1782"
+        },
+        {
+          "path": "crates/x0k-runtime/src/conformance/replies.rs",
+          "hash": "aafa76759c30973f"
+        },
+        {
+          "path": "crates/x0k-runtime/src/conformance.rs",
+          "hash": "1ece9530fa72c4aa"
+        }
+      ]
+    }
+  ]
+}

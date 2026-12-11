@@ -1,0 +1,17 @@
+{
+  "source": "implementation/platform/runtime-evolve.md",
+  "source_hash": "b4f6f2837dbceb63",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "ce8fd4cf5ac484f8",
+      "outputs": [
+        {
+          "path": "crates/x0k-runtime/src/evolve.rs",
+          "hash": "dc508020090e9124"
+        }
+      ]
+    }
+  ]
+}

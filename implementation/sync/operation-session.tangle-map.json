@@ -1,0 +1,33 @@
+{
+  "source": "implementation/sync/operation-session.md",
+  "source_hash": "076cfa9390ad6e02",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "3cd27a3a5cbac687",
+      "outputs": [
+        {
+          "path": "crates/x0k-operation-wire/src/session.rs",
+          "hash": "2b9f3b8c619440e5"
+        },
+        {
+          "path": "crates/x0k-operation-session/src/session.rs",
+          "hash": "2b8f30a298b3457f"
+        },
+        {
+          "path": "crates/x0k-operation-session/Cargo.toml",
+          "hash": "a76493f7f5a02fd7"
+        },
+        {
+          "path": "crates/x0k-operation-session/src/lib.rs",
+          "hash": "1c5a80a708fa10b9"
+        },
+        {
+          "path": "crates/x0k-operation-session/benches/session_call.rs",
+          "hash": "46bd2782965f2699"
+        }
+      ]
+    }
+  ]
+}

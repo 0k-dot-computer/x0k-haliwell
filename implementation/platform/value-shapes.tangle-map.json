@@ -1,0 +1,25 @@
+{
+  "source": "implementation/platform/value-shapes.md",
+  "source_hash": "163aa30db4837c7a",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "ed09ec04eb585137",
+      "outputs": [
+        {
+          "path": "crates/x0k-datum/src/shape.rs",
+          "hash": "30400ca95eb85428"
+        },
+        {
+          "path": "crates/x0k-datum/tests/suite/shape_derive.rs",
+          "hash": "86a2dcd8e72dae8e"
+        },
+        {
+          "path": "crates/x0k-datum/tests/suite/shape_bridge.rs",
+          "hash": "59ebf8a1eb17c295"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "source": "implementation/platform/datum-arena.md",
+  "source_hash": "eb8d65467292ffaf",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "2ec689e05fafea61",
+      "outputs": [
+        {
+          "path": "crates/x0k-datum/src/arena.rs",
+          "hash": "2594d6410b7bf1dd"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "source": "implementation/platform/runtime-answers-withdrawn.md",
+  "source_hash": "4cea0f4d94a39360",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "9ecf38336a7e51e6",
+      "outputs": [
+        {
+          "path": "crates/x0k-runtime/src/answers_withdrawn.rs",
+          "hash": "7f0006bac9cf323d"
+        }
+      ]
+    }
+  ]
+}

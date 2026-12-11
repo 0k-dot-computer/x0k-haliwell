@@ -1,0 +1,41 @@
+{
+  "source": "implementation/platform/runtime.md",
+  "source_hash": "c84a99e23dc22482",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "6264f040e7423b3c",
+      "outputs": [
+        {
+          "path": "crates/x0k-runtime/Cargo.toml",
+          "hash": "0b163e02f4863d58"
+        },
+        {
+          "path": "crates/x0k-runtime/src/set.rs",
+          "hash": "1a69de2804894d4e"
+        },
+        {
+          "path": "crates/x0k-runtime/src/machine.rs",
+          "hash": "18c789f83fbcec5b"
+        },
+        {
+          "path": "crates/x0k-runtime/src/children.rs",
+          "hash": "a7dd07597adf0477"
+        },
+        {
+          "path": "crates/x0k-runtime/src/invocation.rs",
+          "hash": "f22f5659da13f784"
+        },
+        {
+          "path": "crates/x0k-runtime/src/ids.rs",
+          "hash": "b74bc27a9da36222"
+        },
+        {
+          "path": "crates/x0k-runtime/src/lib.rs",
+          "hash": "56f208e5f3348068"
+        }
+      ]
+    }
+  ]
+}

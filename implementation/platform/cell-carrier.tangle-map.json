@@ -1,0 +1,33 @@
+{
+  "source": "implementation/platform/cell-carrier.md",
+  "source_hash": "d93b148b77cf5db7",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "6704a15f1fab6898",
+      "outputs": [
+        {
+          "path": "crates/x0k-cell-cog/gls/carrier.gls",
+          "hash": "689b03dbcd0acdc1"
+        },
+        {
+          "path": "crates/x0k-cell-cog/src/carrier.rs",
+          "hash": "28ca5f8728cfeaec"
+        },
+        {
+          "path": "crates/x0k-cell-cog/tests/carrier.rs",
+          "hash": "2ed5cd684dc563d8"
+        },
+        {
+          "path": "crates/x0k-cell-cog/tests/carrier_commit.rs",
+          "hash": "53542672117ba786"
+        },
+        {
+          "path": "crates/x0k-cell-cog/tests/carrier_jets.rs",
+          "hash": "c7c0431d3e247add"
+        }
+      ]
+    }
+  ]
+}

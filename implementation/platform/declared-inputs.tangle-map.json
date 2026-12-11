@@ -1,0 +1,17 @@
+{
+  "source": "implementation/platform/declared-inputs.md",
+  "source_hash": "e525d198dddc0860",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "7693765d5c094462",
+      "outputs": [
+        {
+          "path": "crates/x0k-runtime-contract/src/input.rs",
+          "hash": "8d0bf924f69db618"
+        }
+      ]
+    }
+  ]
+}

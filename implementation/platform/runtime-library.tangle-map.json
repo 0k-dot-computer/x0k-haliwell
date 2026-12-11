@@ -1,0 +1,17 @@
+{
+  "source": "implementation/platform/runtime-library.md",
+  "source_hash": "f94151a1bee3988e",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "c12422cf14eaf256",
+      "outputs": [
+        {
+          "path": "crates/x0k-edge-abi/src/library.rs",
+          "hash": "8261fc598c0abf6b"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": "implementation/malleable-runtime/host-supplied.md",
+  "source_hash": "c5bbed146f490152",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "4c1fd40a6fe53bf0",
+      "outputs": [
+        {
+          "path": "crates/x0k-cell-hosting/src/host_supplied.rs",
+          "hash": "1202081f3f43aabe"
+        },
+        {
+          "path": "crates/x0k-operations/src/operations/host_supplied.rs",
+          "hash": "78a520ae099750b6"
+        }
+      ]
+    }
+  ]
+}

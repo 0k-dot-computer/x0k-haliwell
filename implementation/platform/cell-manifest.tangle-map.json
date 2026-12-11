@@ -1,0 +1,33 @@
+{
+  "source": "implementation/platform/cell-manifest.md",
+  "source_hash": "40a3c65126929b99",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "e0af9a6959322500",
+      "outputs": [
+        {
+          "path": "crates/x0k-cell-manifest/Cargo.toml",
+          "hash": "bc033b75df06c4a1"
+        },
+        {
+          "path": "crates/x0k-cell-manifest/src/lib.rs",
+          "hash": "6e5fe9685364ecd5"
+        },
+        {
+          "path": "crates/x0k-cell-manifest/src/binding.rs",
+          "hash": "b4ea83f6d3c5f07f"
+        },
+        {
+          "path": "crates/x0k-cell-manifest/src/cell_manifest.rs",
+          "hash": "6fce4fa03b477e06"
+        },
+        {
+          "path": "crates/x0k-cell-manifest/src/read_program.rs",
+          "hash": "4e59613df0c02465"
+        }
+      ]
+    }
+  ]
+}

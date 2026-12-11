@@ -1,0 +1,29 @@
+{
+  "source": "implementation/platform/datum.md",
+  "source_hash": "0dcd9737d4a4f7e1",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "bcb33c635bc86d9a",
+      "outputs": [
+        {
+          "path": "crates/x0k-datum/Cargo.toml",
+          "hash": "4ce3975f68140e7e"
+        },
+        {
+          "path": "crates/x0k-datum/tests/suite/main.rs",
+          "hash": "b366267b390d5ce7"
+        },
+        {
+          "path": "crates/x0k-datum/tests/suite/conformance.rs",
+          "hash": "8784688036e5cef8"
+        },
+        {
+          "path": "crates/x0k-datum/src/lib.rs",
+          "hash": "a59152b3f0738a72"
+        }
+      ]
+    }
+  ]
+}

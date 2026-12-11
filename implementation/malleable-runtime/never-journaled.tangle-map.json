@@ -1,0 +1,25 @@
+{
+  "source": "implementation/malleable-runtime/never-journaled.md",
+  "source_hash": "9f008f87313ff236",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "e6134935be8f514d",
+      "outputs": [
+        {
+          "path": "crates/x0k-cell-faces/tests/never_journaled.rs",
+          "hash": "707be84b20a195b9"
+        },
+        {
+          "path": "crates/x0k-cell-hosting/src/never_journaled.rs",
+          "hash": "884b954d28c5880b"
+        },
+        {
+          "path": "crates/x0k-operations/src/operations/never_journaled.rs",
+          "hash": "a764503e68c5e6ad"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "source": "implementation/platform/runtime-native-outcomes.md",
+  "source_hash": "ba05debcac2f74b9",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "da9460b9341a32be",
+      "outputs": [
+        {
+          "path": "crates/x0k-runtime-native/src/outcome.rs",
+          "hash": "d4b1fe45fbd610b5"
+        }
+      ]
+    }
+  ]
+}
